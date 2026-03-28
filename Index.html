@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Home</title>
+<link rel="stylesheet" href="CSS/styles.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header>
+<h2>Rahul Thapa Shop</h2>
+<nav>
+<a href="index.html">Home</a>
+<a href="Shop.html">Shop</a>
+<a href="contacts.html">Contact</a>
+</nav>
+
+<button class="toggle-btn" onclick="toggleMode()">🌙</button>
+</header>
+
+<main>
+
+<section class="hero">
+<h1>Electronic Gadgets</h1>
+</section>
+
+<section class="products">
+<h2>Featured</h2>
+
+<div class="grid">
+<div class="card">
+<img src="Images/Product 1.jpg">
+<h3>Headphone</h3>
+<p class="price">$35</p>
+<a href="product1.html">View</a>
+</div>
+
+<div class="card">
+<img src="Images/Product 2.jpg">
+<h3>Keyboard</h3>
+<p class="price">$45</p>
+<a href="product2.html">View</a>
+</div>
+
+<div class="card">
+<img src="Images/Product 3.jpg">
+<h3>Mouse</h3>
+<p class="price">$20</p>
+<a href="product3.html">View</a>
+</div>
+</div>
+
+</section>
+
+</main>
+
+<footer>© 2026 Rahul Thapa MyShop</footer>
+
+<script>
+function toggleMode(){
+  document.body.classList.toggle("light");
+}
+</script>
+
+</body>
+</html>
